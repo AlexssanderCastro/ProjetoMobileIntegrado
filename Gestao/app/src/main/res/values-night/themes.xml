@@ -1,0 +1,5 @@
+<resources>
+    <!-- Variante escura: tema de plataforma sem ActionBar. As cores reais (dark)
+         são aplicadas pelo AppTheme do Compose. -->
+    <style name="Theme.AppGestaoAcademica" parent="android:Theme.Material.NoActionBar" />
+</resources>

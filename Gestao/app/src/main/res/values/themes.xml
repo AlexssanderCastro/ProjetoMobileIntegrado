@@ -1,0 +1,5 @@
+<resources>
+    <!-- App 100% Jetpack Compose: as cores reais vêm do AppTheme (Compose).
+         Aqui basta um tema de plataforma sem ActionBar para o splash inicial. -->
+    <style name="Theme.AppGestaoAcademica" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

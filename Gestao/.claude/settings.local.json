@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew compileDebugKotlin --console=plain)",
+      "Bash(./gradlew assembleDebug --console=plain)",
+      "Bash(./gradlew :app:compileDebugKotlin)",
+      "PowerShell(& \"$env:LOCALAPPDATA\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\" devices)",
+      "Bash(./gradlew :app:installDebug)"
+    ]
+  }
+}
