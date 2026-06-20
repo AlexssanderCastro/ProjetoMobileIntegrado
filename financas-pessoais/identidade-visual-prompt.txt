@@ -1,0 +1,37 @@
+================================================================
+PADRÃO DE CORES — IDENTIDADE VISUAL
+================================================================
+
+PROMPT (copie e cole)
+---------------------
+Use a seguinte paleta de cores como padrão de identidade visual.
+A cor principal é o verde, com teal como cor secundária. Use o
+amarelo apenas para alertas e o vermelho apenas para erros ou
+itens negativos. Inclua variações para tema claro e escuro.
+
+
+PALETA DE CORES (HEX)
+---------------------
+
+# PRINCIPAIS
+Verde Primário      #2E7D32
+Verde Escuro        #1B5E20
+Verde Claro         #A5D6A7
+Teal Secundário     #00796B
+Amarelo Alerta      #F9A825
+Vermelho Perigo     #C62828
+
+# TEMA CLARO
+Fundo Claro         #F6F8F6
+Superfície Clara    #FFFFFF
+Texto Escuro        #1A1C19
+
+# TEMA ESCURO
+Verde Primário Dark #81C784
+Fundo Escuro        #101410
+Superfície Escura   #1C211B
+Texto Claro         #E2E3DE
+
+# NEUTRO
+Branco              #FFFFFF
+================================================================

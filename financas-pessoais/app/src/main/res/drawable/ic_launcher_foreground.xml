@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Símbolo de cifrão (R$) estilizado, centralizado na área segura do ícone adaptativo. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C46,30 40,35 40,42 C40,49 46,52 54,54 C62,56 68,59 68,66 C68,73 62,78 54,78 C46,78 40,73 40,66 L48,66 C48,69 50,71 54,71 C58,71 60,69 60,66 C60,63 56,61 50,59 C42,57 32,54 32,44 C32,35 40,28 54,28 C68,28 76,35 76,44 L68,44 C68,40 62,37 54,37 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,22 L57,22 L57,84 L51,84 Z" />
+</vector>
